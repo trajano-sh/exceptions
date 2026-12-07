@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9ea40c49-4a60-4dbe-9130-30c693e97248" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="package-info" />
+        <option value="Exception" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.613651167732895" />
+      <entry key="MS500" value="4.178805333041627" />
+      <entry key="S2" value="9.036614597514003" />
+      <entry key="S5" value="11.587339895741378" />
+      <entry key="S10" value="12.7061179488939" />
+      <entry key="S30" value="13.825428158238168" />
+      <entry key="S60" value="16.192176516364114" />
+      <entry key="M2" value="21.37720771452805" />
+      <entry key="M5" value="32.81824897589945" />
+      <entry key="M10" value="61.126954562944576" />
+      <entry key="M15" value="94.15751716505429" />
+      <entry key="M30" value="180.61689259875132" />
+      <entry key="H1" value="284.7914607691881" />
+      <entry key="H2" value="373.50783044658806" />
+      <entry key="H4" value="432.931731312211" />
+      <entry key="D1" value="492.72978929689157" />
+      <entry key="W1" value="504.07537584288724" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.2829233127453148E-99" />
+      <entry key="S2" value="2.2806848067846794E-25" />
+      <entry key="S5" value="2.2417144057239538E-10" />
+      <entry key="S10" value="3.530024361919284E-5" />
+      <entry key="S30" value="0.1706879574110937" />
+      <entry key="S60" value="1.636931856705506" />
+      <entry key="M2" value="5.241913179064172" />
+      <entry key="M5" value="13.257715001072519" />
+      <entry key="M10" value="28.747609110395153" />
+      <entry key="M15" value="44.837239816378315" />
+      <entry key="M30" value="87.69150836133582" />
+      <entry key="H1" value="142.43289219891406" />
+      <entry key="H2" value="190.83440439626366" />
+      <entry key="H4" value="223.87118436814632" />
+      <entry key="D1" value="257.4944433427275" />
+      <entry key="W1" value="263.91052841834363" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.5884047388511249" />
+      <entry key="MS500" value="4.162655351883339" />
+      <entry key="S2" value="9.019810365973632" />
+      <entry key="S5" value="11.577082166086191" />
+      <entry key="S10" value="12.70019724719687" />
+      <entry key="S30" value="13.98708547423764" />
+      <entry key="S60" value="17.793684527273168" />
+      <entry key="M2" value="26.561531060777668" />
+      <entry key="M5" value="46.016621538929975" />
+      <entry key="M10" value="89.81035202921922" />
+      <entry key="M15" value="138.9267884739818" />
+      <entry key="M30" value="268.2376175238002" />
+      <entry key="H1" value="427.16366496039825" />
+      <entry key="H2" value="564.3003342030664" />
+      <entry key="H4" value="656.7779647564107" />
+      <entry key="D1" value="750.2193901508905" />
+      <entry key="W1" value="767.9851937590852" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N0m0ahkuxrBrRdvnb0Kntk7WRC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.LoginApp.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/lora/Área de trabalho/EMPRESA/VW_PRIME_STORE/backend&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/lora/Área de trabalho/gui/src/main/java/dev/trajano/system/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.LoginApp">
+    <configuration name="LoginApp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="$USER_HOME$/.jdks/openjdk-26.0.2.1" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="dev.trajano.system.modules.login.LoginApp" />
+      <module name="gui" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.trajano.system.modules.login.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dev.trajano.system.Main" />
+      <module name="gui" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.trajano.exceptions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.LoginApp" />
+      <item itemvalue="Application.Main" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LoginApp" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9ea40c49-4a60-4dbe-9130-30c693e97248" name="Changes" comment="" />
+      <created>1796392136699</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796392136699</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
