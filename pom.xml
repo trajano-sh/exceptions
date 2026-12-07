@@ -40,12 +40,6 @@
             <artifactId>spring-boot-starter-webmvc-test</artifactId>
             <scope>test</scope>
         </dependency>
-        <dependency>
-            <groupId>com.github.trajano-sh</groupId>
-            <artifactId>exceptions</artifactId>
-            <version>v1.0.1</version>
-        </dependency>
-
     </dependencies>
     <repositories>
         <repository>

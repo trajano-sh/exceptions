@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9ea40c49-4a60-4dbe-9130-30c693e97248" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/jipack.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2531345006931605" />
-      <entry key="MS500" value="2.320292227236775" />
-      <entry key="S2" value="3.7757415636830784" />
-      <entry key="S5" value="4.421905517014541" />
-      <entry key="S10" value="4.697878526354696" />
-      <entry key="S30" value="8.37429991288005" />
-      <entry key="S60" value="24.792601287258723" />
-      <entry key="M2" value="54.80946846059142" />
-      <entry key="M5" value="113.90952454822069" />
-      <entry key="M10" value="180.78773644442208" />
-      <entry key="M15" value="232.08852455134686" />
-      <entry key="M30" value="346.5374043349294" />
-      <entry key="H1" value="480.2629534310663" />
-      <entry key="H2" value="596.8027070713177" />
-      <entry key="H4" value="676.7040854459007" />
-      <entry key="D1" value="758.6197825724716" />
-      <entry key="W1" value="774.3297755062181" />
+      <entry key="MS100" value="2.408953146498309" />
+      <entry key="MS500" value="4.9216251746092485" />
+      <entry key="S2" value="7.940589652520934" />
+      <entry key="S5" value="15.788693657507194" />
+      <entry key="S10" value="26.210909184938814" />
+      <entry key="S30" value="45.05383267888868" />
+      <entry key="S60" value="62.73153994864042" />
+      <entry key="M2" value="93.7423217642629" />
+      <entry key="M5" value="158.11780891952375" />
+      <entry key="M10" value="229.55848188922513" />
+      <entry key="M15" value="283.3117029651766" />
+      <entry key="M30" value="401.3742856509425" />
+      <entry key="H1" value="538.274993177316" />
+      <entry key="H2" value="657.4782963970586" />
+      <entry key="H4" value="739.2571003716652" />
+      <entry key="D1" value="823.1632716422739" />
+      <entry key="W1" value="839.2632255906179" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.2988555258265985E-178" />
-      <entry key="S5" value="1.639454972443126E-71" />
-      <entry key="S10" value="9.546349009832411E-36" />
-      <entry key="S30" value="1.1037975262239558E-11" />
-      <entry key="S60" value="1.3163575486380324E-5" />
-      <entry key="M2" value="0.014864881700431163" />
-      <entry key="M5" value="1.269221243127034" />
-      <entry key="M10" value="8.894797344710515" />
-      <entry key="M15" value="20.51138976790874" />
-      <entry key="M30" value="59.31105501497278" />
-      <entry key="H1" value="117.13841613171623" />
-      <entry key="H2" value="173.06179384639074" />
-      <entry key="H4" value="213.1917823651538" />
-      <entry key="D1" value="255.4053001484538" />
-      <entry key="W1" value="263.6035738412469" />
+      <entry key="MS100" value="1.5130961050044853E-71" />
+      <entry key="MS500" value="8.302983008923545E-15" />
+      <entry key="S2" value="5.272219120144976E-4" />
+      <entry key="S5" value="0.10783093108509002" />
+      <entry key="S10" value="0.7687946981875972" />
+      <entry key="S30" value="3.3990948668660383" />
+      <entry key="S60" value="5.149495136272201" />
+      <entry key="M2" value="6.406306126546411" />
+      <entry key="M5" value="8.380826967349606" />
+      <entry key="M10" value="15.819219276318094" />
+      <entry key="M15" value="27.148819274231126" />
+      <entry key="M30" value="65.54246372504892" />
+      <entry key="H1" value="123.43879513241747" />
+      <entry key="H2" value="179.8163451754741" />
+      <entry key="H4" value="220.42682987005762" />
+      <entry key="D1" value="263.25284101578444" />
+      <entry key="W1" value="271.581100808783" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1937883783734429" />
-      <entry key="MS500" value="2.298171582136388" />
-      <entry key="S2" value="3.766693252178603" />
-      <entry key="S5" value="4.417639849894376" />
-      <entry key="S10" value="4.695585925052173" />
-      <entry key="S30" value="8.368281610431952" />
-      <entry key="S60" value="24.777247488247326" />
-      <entry key="M2" value="54.80537348225764" />
-      <entry key="M5" value="115.15897539986362" />
-      <entry key="M10" value="189.6534753587101" />
-      <entry key="M15" value="252.56204611108362" />
-      <entry key="M30" value="405.79681039124006" />
-      <entry key="H1" value="597.3494612730206" />
-      <entry key="H2" value="769.8254738594895" />
-      <entry key="H4" value="889.8715850738857" />
-      <entry key="D1" value="1014.0201914149709" />
-      <entry key="W1" value="1037.932627057941" />
+      <entry key="MS100" value="2.3821728128777044" />
+      <entry key="MS500" value="4.908628675125021" />
+      <entry key="S2" value="7.9354698430080175" />
+      <entry key="S5" value="15.874678848770523" />
+      <entry key="S10" value="26.892372809457456" />
+      <entry key="S30" value="48.28277636106084" />
+      <entry key="S60" value="67.73497138255355" />
+      <entry key="M2" value="100.04566248226392" />
+      <entry key="M5" value="166.4394297340044" />
+      <entry key="M10" value="245.32856310009498" />
+      <entry key="M15" value="310.4094997316975" />
+      <entry key="M30" value="466.8587817504784" />
+      <entry key="H1" value="661.6586940608402" />
+      <entry key="H2" value="837.2539234699215" />
+      <entry key="H4" value="959.6587481344029" />
+      <entry key="D1" value="1086.4110597836236" />
+      <entry key="W1" value="1110.8435806714344" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -103,6 +101,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ExceptionApplication.executor&quot;: &quot;Run&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/lora/Área de trabalho/EMPRESA/VW_PRIME_STORE/backend&quot;,
@@ -127,7 +126,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.LoginApp">
+  <component name="RunManager" selected="Spring Boot.ExceptionApplication">
     <configuration name="LoginApp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="$USER_HOME$/.jdks/openjdk-26.0.2.1" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
@@ -156,12 +155,28 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="ExceptionApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="dev.trajano.exceptions.modules.ExceptionApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.trajano.exceptions.modules.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <list>
       <item itemvalue="Application.LoginApp" />
       <item itemvalue="Application.Main" />
+      <item itemvalue="Spring Boot.ExceptionApplication" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.ExceptionApplication" />
         <item itemvalue="Application.LoginApp" />
         <item itemvalue="Application.Main" />
       </list>
