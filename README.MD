@@ -1,0 +1,1 @@
+[![](https://jitpack.io/v/trajano-sh/exceptions.svg)](https://jitpack.io/#trajano-sh/exceptions)
